@@ -1,12 +1,25 @@
-# HooBank - Modern UI/UX website using React.js & Tailwind CSS
+# React Tailwind Frontend Project 🚀
 
-![HooBank](https://i.ibb.co/BK1Hn0x/Screenshot-2022-08-08-at-4-05-48-PM.png)
+A modern frontend UI built using React, Tailwind CSS, and Vite.
 
-### [🌟 Become a top 1% Next.js 13 developer in only one course](https://jsmastery.pro/next13)
-### [🚀 Land your dream programming job in 6 months](https://jsmastery.pro/masterclass)
+## 🌟 Features
+- Modern UI design
+- Fully responsive website
+- Clean component structure
+- Tailwind CSS styling
+- Smooth animations
 
-### Showcase your dev skills with practical experience and land the coding career of your dreams
-💻 JS Mastery Pro - https://jsmastery.pro/youtube
-✅ A special YOUTUBE discount code is automatically applied!
+## 🛠️ Tech Stack
+- React.js
+- Tailwind CSS
+- JavaScript
+- Vite
 
-📙 Get the Ultimate Frontend & Backend Development Roadmaps, a Complete JavaScript Cheatsheet, Portfolio Tips, and more - https://www.jsmastery.pro/links
+## 📸 Preview
+(Add screenshot here)
+
+## 👨‍💻 Author
+Shivam
+
+## 🔗 GitHub
+https://github.com/ShivamBraja123
